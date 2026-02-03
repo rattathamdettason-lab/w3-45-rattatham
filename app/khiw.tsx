@@ -16,13 +16,13 @@ export default function Khiw(){
 
     return(
         <View style={styles.box}>
-            <Text style={styles.textTitle}>คำนวนพื้นที่</Text>
+            <Text style={styles.textTitle}>คำนวนเส้นรอบรูปสามเหลี่ยม</Text>
             {/* <Button title="ไปหน้า 2"/>*/}
 
-            <Text>ด้าน1 คือ {he}</Text>
-            <Text>ด้าน2 คือ {te}</Text>
-            <Text>ด้าน3 คือ {ke}</Text>
-            <Text>พื้นที่สี่เหลี่ยม คือ {area}</Text>
+            <Text>ด้าน1 คือ {he} เซ็นติเมตร</Text>
+            <Text>ด้าน2 คือ {te} เซ็นติเมตร</Text>
+            <Text>ด้าน3 คือ {ke} เซ็นติเมตร</Text>
+            <Text>เส้นรอบรูปสามเหลี่ยม คือ {area} เซ็นติเมตร</Text>
 
             <TextInput style={styles.textInput} 
             placeholder="กรอกด้าน1" 
@@ -42,8 +42,8 @@ export default function Khiw(){
             placeholder="กรอกด้าน3" 
             placeholderTextColor="gray"
             value={ke.toString()}
-            onChangeText={(l) =>  setke(Number(l))}
-            /> 
+            onChangeText={(k) =>  setke(Number(k))}
+            /> +
         
             <Button title="คำนวน" onPress={() => rectangleCal()}/>
         </View>
